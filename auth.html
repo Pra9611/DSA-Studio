@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>DSA Studio · Python DSA Bootcamp</title><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/extra.css"></head>
+<body class="auth"><header><div class="wrap top"><div class="brand"><img src="/logo.svg" alt="">DSA Studio</div><div class="tools" id="lang"></div></div></header>
+<main><div class="gate card"><section class="welcome"><b class="daytag" data-t="badge"></b><h1>Python DSA<br>Bootcamp</h1><p data-t="pitch"></p><div class="authTrail"></div></section>
+<section class="access"><div class="switcher"><a href="/login" data-t="login"></a><a href="/signup" data-t="signup"></a></div>
+<form id="send"><h2></h2><p data-t="explain"></p><label id="nameLabel"><span data-t="name"></span><div class="field"><i data-lucide="user-round"></i><input id="name" autocomplete="name" maxlength="60"></div></label>
+<label><span data-t="email"></span><div class="field"><i data-lucide="mail"></i><input id="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required></div></label>
+<button class="primary" type="submit" data-t="send"></button><small class="help"><i data-lucide="shield-check"></i><span data-t="private"></span></small></form>
+<form id="verify" hidden><h2 data-t="check"></h2><p><span data-t="sent"></span> <b id="dest"></b></p>
+<label><span data-t="code"></span><div class="field"><i data-lucide="key-round"></i><input inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" id="code" maxlength="6" required placeholder="000000"></div></label>
+<button class="primary" data-t="confirm"></button><div class="between"><button type="button" id="change" class="text" data-t="change"></button><button type="button" id="again" class="text"></button></div></form><div id="message" role="alert"></div></section></div></main>
+<script src="/icons.js"></script><script src="/languages.js"></script><script src="/auth.js"></script></body></html>

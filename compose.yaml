@@ -1,0 +1,15 @@
+services:
+  studio:
+    build: .
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATA_DIR: /app/data
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - studio_data:/app/data
+    restart: unless-stopped
+volumes:
+  studio_data:

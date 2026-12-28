@@ -1,0 +1,9 @@
+FROM node:24-bookworm-slim
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev && npm cache clean --force && mkdir /app/data && chown node:node /app/data
+COPY --chown=node:node . .
+ENV NODE_ENV=production DATA_DIR=/app/data
+USER node
+EXPOSE 3000
+CMD ["node","server.mjs"]
